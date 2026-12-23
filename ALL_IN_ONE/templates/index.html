@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ALL IN ONE — Everyday tools, one workspace</title>
+  <meta name="description" content="ALL IN ONE is a simple online workspace for PDF editing, image utilities, QR codes, calculators and developer tools.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <a class="brand" href="#top">
+      <span class="brandmark">✦</span> ALL IN ONE
+    </a>
+    <div class="navlinks">
+      <a href="#tools">Tools</a>
+      <a href="#how">How it works</a>
+      <a href="#about">About</a>
+      <button id="themeBtn" class="ghost" type="button">☾ Theme</button>
+    </div>
+  </nav>
+
+  <main id="top">
+    <!-- Hero & Quick Search -->
+    <section class="hero">
+      <div class="eyebrow">SIMPLE TOOLS · ONE WORKSPACE</div>
+      <h1>Everyday tasks,<br><span>made simpler.</span></h1>
+      <p>
+        Work with PDFs, images, QR codes, calculators and developer utilities in one clean workspace.
+        No AI features, no clutter.
+      </p>
+      <div class="searchwrap">
+        <span>⌕</span>
+        <input id="search" placeholder="Search tools… try ‘PDF to QR’">
+        <button id="voiceBtn" type="button" title="Voice search" aria-label="Start voice search">🎙</button>
+      </div>
+      <div class="voicehint" id="voiceStatus" aria-live="polite">
+        Tap the microphone and speak to search tools.
+      </div>
+      <div class="hero-tags">
+        <span>◇ Guest friendly</span>
+        <span>▣ File tools</span>
+        <span>⚡ Simple workflow</span>
+      </div>
+    </section>
+
+    <!-- Filterable Tool Cards -->
+    <section id="tools" class="section">
+      <div class="sectionhead">
+        <div>
+          <div class="eyebrow">YOUR TOOLBOX</div>
+          <h2>Explore tools</h2>
+          <p class="muted">Choose a tool to see a short guide and get started.</p>
+        </div>
+        <span class="muted" id="count"></span>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">All tools</button>
+        <button class="filter" data-filter="pdf">PDF</button>
+        <button class="filter" data-filter="image">Images</button>
+        <button class="filter" data-filter="qr">QR codes</button>
+        <button class="filter" data-filter="calculator">Calculators</button>
+        <button class="filter" data-filter="developer">Developer</button>
+        <button class="filter" data-filter="security">Utilities</button>
+      </div>
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how" class="section how">
+      <div class="eyebrow">3 SIMPLE STEPS</div>
+      <h2>How to use ALL IN ONE</h2>
+      <div class="steps">
+        <article class="step">
+          <div class="stepnum">01</div>
+          <div class="stepicon">⌕</div>
+          <h3>Find a tool</h3>
+          <p>Search by name or browse categories. Each card has a unique icon and a short explanation.</p>
+        </article>
+        <article class="step">
+          <div class="stepnum">02</div>
+          <div class="stepicon">⇧</div>
+          <h3>Add your input</h3>
+          <p>Choose a file or enter text. Read the small instructions shown inside the tool window.</p>
+        </article>
+        <article class="step">
+          <div class="stepnum">03</div>
+          <div class="stepicon">⇩</div>
+          <h3>Process & save</h3>
+          <p>Press the action button, wait for processing, then download your result.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Voice Tools -->
+    <section class="section split">
+      <div>
+        <div class="eyebrow">VOICE TOOLS</div>
+        <h2>Speak to search or dictate</h2>
+        <p class="muted">
+          Use the microphone to find a tool by voice. Voice typing can also place speech into a text box.
+          Microphone permission and browser support are required; Chrome or Edge usually work best.
+        </p>
+        <button class="primary" id="voiceTypingBtn" type="button">🎤 Open voice typing</button>
+      </div>
+      <div class="voice-demo">
+        <div class="micpulse">🎙</div>
+        <div class="voicewave">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <b>Speak naturally</b>
+        <small>English or Hindi recognition</small>
+      </div>
+    </section>
+
+    <!-- Percentage Calculator -->
+    <section class="section">
+      <div class="sectionhead">
+        <div>
+          <div class="eyebrow">QUICK CALCULATIONS</div>
+          <h2>Percentage calculator</h2>
+        </div>
+      </div>
+      <div class="calcgrid">
+        <label>
+          Obtained marks
+          <input id="part" type="number" placeholder="e.g. 420">
+        </label>
+        <label>
+          Total marks
+          <input id="whole" type="number" placeholder="e.g. 500">
+        </label>
+        <div class="calcresult">
+          <span id="pct">—</span>
+          <small>Percentage</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+      <div class="eyebrow">ABOUT THIS WEBSITE</div>
+      <h2>One place for useful everyday work.</h2>
+      <p>
+        ALL IN ONE is a lightweight utility website designed to make common digital tasks easier.
+        It brings together PDF tools, image tools, QR creation, calculators and developer utilities
+        with a straightforward interface. Select a tool, provide the required input, process it and
+        save the output.
+      </p>
+      <div class="aboutgrid">
+        <div>
+          <b>What it can do</b>
+          <p>
+            Merge, rotate, split and edit PDFs by adding text; convert PDF pages to images; convert
+            images to PDF; create QR codes from text or a PDF download link; resize and convert images;
+            and use simple calculators.
+          </p>
+        </div>
+        <div>
+          <b>How your files are handled</b>
+          <p>
+            Files are uploaded to this website's server for processing and temporary copies are removed
+            after the request. Generated outputs remain available for download on the server. Avoid
+            uploading sensitive or confidential documents.
+          </p>
+        </div>
+        <div>
+          <b>Helpful to know</b>
+          <p>
+            PDF to QR creates a QR code containing a link to download the uploaded PDF. For other
+            people to open it, deploy the site on a public HTTPS address and set PUBLIC_BASE_URL to
+            that address.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footerbrand">✦ ALL IN ONE</div>
+      <p>Everyday tools, clearly explained.</p>
+      <div class="footerlinks">
+        <a href="#tools">Browse tools</a>
+        <a href="#how">How it works</a>
+        <a href="#about">About / Website bio</a>
+      </div>
+      <small>© <span id="year"></span> ALL IN ONE. Use tools responsibly. File processing limits may apply.</small>
+    </footer>
+  </main>
+
+  <!-- Tool Modal & Toast -->
+  <div id="modal" class="modal" hidden>
+    <div class="modalbox">
+      <button id="close" class="close" aria-label="Close">×</button>
+      <div id="modalbody"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
